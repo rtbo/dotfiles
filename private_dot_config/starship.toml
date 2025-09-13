@@ -1,0 +1,20 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = false
+command_timeout = 800
+
+[gcloud]
+disabled=true
+
+format="""
+...
+${custom.jj}\
+...
+"""
+
+[custom.jj]
+command='''starship-jj --ignore-working-copy starship prompt'''
+format="(blue bold) $output"
+symbol = "󱗆 "
+when = "jj root --ignore-working-copy"
+
