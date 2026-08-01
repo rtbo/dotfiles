@@ -1,10 +1,6 @@
-local util = require "conform.util"
-
 local options = {
-  log_level = vim.log.levels.DEBUG,
   formatters_by_ft = {
     lua = { "stylua" },
-    python = { "isort", "black" },
     -- css = { "prettier" },
     -- html = { "prettier" },
   },

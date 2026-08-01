@@ -6,13 +6,13 @@ end
 
 local act = wezterm.action
 
-config.font_size = 12
+config.font_size = 13
 config.color_scheme = 'Dracula'
 config.hide_tab_bar_if_only_one_tab = true
 config.use_fancy_tab_bar = true
 config.tab_bar_at_bottom = true
-config.window_background_opacity = 0.95
-config.window_decorations = 'RESIZE'
+config.window_background_opacity = 0.85
+config.window_decorations = 'NONE'
 config.window_padding = {
 	left = '1cell',
 	right = '1cell',

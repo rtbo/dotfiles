@@ -10,41 +10,7 @@ return {
     lazy = false,
   },
 
-  -- PYTHON
-
-  -- RUST
-
-  {
-    "mrcjkb/rustaceanvim",
-    version = "^6", -- Recommended
-    lazy = false, -- This plugin is already lazy
-  },
-
-  {
-    "rust-lang/rust.vim",
-    ft = "rust",
-    init = function()
-      vim.g.rustfmt_autosave = 0
-    end
-  },
-
-  {
-    "saecki/crates.nvim",
-    ft = {"toml"},
-    config = function()
-      require("crates").setup {
-        completion = {
-          cmp = {
-            enabled = true
-          },
-        },
-      }
-      require("cmp").setup.buffer({
-        sources = { { name = "crates" } }
-      })
-    end
-  },
-
+  -- These are some examples, uncomment them if you want to see them work!
   {
     "neovim/nvim-lspconfig",
     config = function()
