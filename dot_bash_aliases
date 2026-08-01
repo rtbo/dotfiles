@@ -1,0 +1,5 @@
+alias ls="eza --icons auto"
+alias sudo="sudo-rs"
+alias lsusb="cyme"
+alias code="code --ozone-platform=wayland"
+
